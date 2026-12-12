@@ -1,3 +1,5 @@
+![Status](https://img.shields.io/badge/status-em%20desenvolvimento-success)
+
 # Java Games 🎮
 
 Repositório público do **Professor George Mendes Marra** sobre como criar jogos em Java.
