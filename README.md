@@ -1,3 +1,4 @@
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![Status](https://img.shields.io/badge/status-em%20desenvolvimento-success)
 
 # Java Games 🎮
