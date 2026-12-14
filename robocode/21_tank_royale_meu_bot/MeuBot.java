@@ -1,3 +1,14 @@
+/*
+ * Arquivo:        MeuBot.java
+ * Versão do Java: Java 11 ou superior (exigência da Bot API do Robocode
+ *                 Tank Royale).
+ * Paradigma:      Orientado a Objetos (herança de Bot) + Orientado a Eventos
+ *                 (o jogo chama os métodos on...() quando algo acontece).
+ *                 Dentro de cada método, a lógica é imperativa.
+ *                 O bot é um programa independente (cliente) que conversa
+ *                 com o servidor do jogo por WebSocket.
+ * Recursos:       método main, BotInfo lido de arquivo JSON.
+ */
 import dev.robocode.tankroyale.botapi.*;
 import dev.robocode.tankroyale.botapi.events.*;
 

@@ -1,3 +1,13 @@
+/*
+ * Arquivo:        RoboStrategy.java
+ * Versão do Java: Java 8 ou superior (exigência do Robocode 1.9.x;
+ *                 compilado também com Java 21).
+ * Paradigma:      Orientado a Objetos (herança de AdvancedRobot) + Orientado a Eventos
+ *                 (o jogo chama os métodos on...() quando algo acontece).
+ *                 Dentro de cada método, a lógica é imperativa.
+ *                 Aplica o padrão de projeto Strategy (polimorfismo por interface).
+ * Recursos:       interface, polimorfismo, atributo final.
+ */
 package alunos;
 
 import robocode.*;

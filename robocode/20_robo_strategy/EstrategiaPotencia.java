@@ -1,3 +1,11 @@
+/*
+ * Arquivo:        EstrategiaPotencia.java
+ * Versão do Java: Java 8 ou superior (exigência do Robocode 1.9.x;
+ *                 compilado também com Java 21).
+ * Paradigma:      Orientado a Objetos: interface do padrão de projeto Strategy
+ *                 (define O QUE fazer, sem dizer COMO).
+ * Recursos:       interface.
+ */
 package alunos;
 
 /**

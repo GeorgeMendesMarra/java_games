@@ -1,3 +1,12 @@
+/*
+ * Arquivo:        PrimeiroRobo.java
+ * Versão do Java: Java 8 ou superior (exigência do Robocode 1.9.x;
+ *                 compilado também com Java 21).
+ * Paradigma:      Orientado a Objetos (herança de Robot) + Orientado a Eventos
+ *                 (o jogo chama os métodos on...() quando algo acontece).
+ *                 Dentro de cada método, a lógica é imperativa.
+ * Recursos:       herança, @Override, laço while.
+ */
 package ensino;
 
 import robocode.*;          // Robot, ScannedRobotEvent, HitByBulletEvent...

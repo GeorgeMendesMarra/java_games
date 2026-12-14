@@ -1,3 +1,11 @@
+/*
+ * Arquivo:        PotenciaPorDistancia.java
+ * Versão do Java: Java 8 ou superior (exigência do Robocode 1.9.x;
+ *                 compilado também com Java 21).
+ * Paradigma:      Orientado a Objetos: implementação concreta do padrão Strategy.
+ *                 Dentro do método, a lógica é imperativa.
+ * Recursos:       implements, @Override, operador ternário.
+ */
 package alunos;
 
 /**

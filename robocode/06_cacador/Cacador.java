@@ -1,3 +1,13 @@
+/*
+ * Arquivo:        Cacador.java
+ * Versão do Java: Java 8 ou superior (exigência do Robocode 1.9.x;
+ *                 compilado também com Java 21).
+ * Paradigma:      Orientado a Objetos (herança de AdvancedRobot) + Orientado a Eventos
+ *                 (o jogo chama os métodos on...() quando algo acontece).
+ *                 Dentro de cada método, a lógica é imperativa.
+ *                 Organizado como máquina de estados (enum Estado).
+ * Recursos:       enum (Java 5+), Math.min / Math.max.
+ */
 package ensino;
 
 import robocode.*;

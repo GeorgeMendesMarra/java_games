@@ -1,3 +1,13 @@
+/*
+ * Arquivo:        Mestre.java
+ * Versão do Java: Java 8 ou superior (exigência do Robocode 1.9.x;
+ *                 compilado também com Java 21).
+ * Paradigma:      Orientado a Objetos (herança de AdvancedRobot) + Orientado a Eventos
+ *                 (o jogo chama os métodos on...() quando algo acontece).
+ *                 Dentro de cada método, a lógica é imperativa.
+ *                 Usa um toque funcional: expressão lambda em computeIfAbsent.
+ * Recursos:       classe interna estática, Map/HashMap com generics, lambda (Java 8+).
+ */
 package ensino;
 
 import robocode.*;
