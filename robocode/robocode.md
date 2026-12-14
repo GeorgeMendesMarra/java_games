@@ -839,7 +839,6 @@ Conceitos: a API mais simples possível; os dados vêm em **campos públicos**, 
 package alunos;
 
 import robocode.*;
-import java.awt.Color;
 
 /**
  * Juniorzinho: usa JuniorRobot, que tem uma API reduzida.
@@ -850,8 +849,10 @@ public class Juniorzinho extends JuniorRobot {
 
     @Override
     public void run() {
-        // Cores: corpo, canhão, radar, bala, arco de scan
-        setColors(Color.PINK, Color.BLACK, Color.BLUE, Color.RED, Color.WHITE);
+        // Cores: corpo, canhão, radar, bala, arco de scan.
+        // No JuniorRobot as cores são int (e não java.awt.Color): use as constantes
+        // black, white, red, orange, yellow, green, blue, purple, brown, gray.
+        setColors(purple, black, blue, red, white);
 
         while (true) {
             ahead(100);

@@ -29,8 +29,6 @@ Anda para frente e para trás varrendo com o canhão. Ao ver alguém, aponta o c
 | `onHitByBullet()` | `turnAheadLeft(100, 90 - hitByBulletBearing)` |
 | `onHitWall()` | `back(50)` |
 
-> **Correção em relação ao `robocode.md`:** lá o exemplo usa `setColors(Color.PINK, ...)`, que não compila, porque no `JuniorRobot` as cores são inteiros. Aqui o código usa as constantes da própria classe (`purple, black, blue, red, white`).
-
 ## Como rodar
 
 Nome `Juniorzinho`, pacote `alunos`. Instruções completas no [README da pasta de robôs](../README.md).
