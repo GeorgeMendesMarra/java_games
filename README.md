@@ -17,7 +17,9 @@ java_games/
 │   └── CacadorDeMoedas.java
 ├── robocode/                           # Material e robôs para o Robocode
 │   ├── robocode.md
-│   └── robocode_robos_exemplo.md
+│   ├── robocode_robos_exemplo.md
+│   ├── README.md                       # Índice dos robôs
+│   └── 01_primeiro_robo/ ... 21_tank_royale_meu_bot/  # Uma pasta por robô
 ├── projeto_para_criar_jogos_em_java.md # Guia passo a passo para iniciantes
 ├── LICENSE                             # Licença BSD 3-Clause
 └── README.md
@@ -68,6 +70,7 @@ A pasta [`robocode`](./robocode) contém:
 
 - [`robocode.md`](./robocode/robocode.md): material de estudo sobre o Robocode
 - [`robocode_robos_exemplo.md`](./robocode/robocode_robos_exemplo.md): robôs de exemplo comentados
+- [`README.md`](./robocode/README.md): índice dos robôs dos dois materiais. Cada robô tem sua própria pasta dentro de `robocode/` (de `01_primeiro_robo` a `21_tank_royale_meu_bot`; o time Lider + Soldado divide a mesma), com o código `.java` comentado e um README explicando a estratégia, os conceitos e desafios
 
 ## ✅ Pré-requisitos
 
@@ -106,7 +109,7 @@ java CacadorDeMoedas
 
 ### Usando os robôs do Robocode
 
-2. Siga o material em [`robocode/robocode.md`](./robocode/robocode.md) e copie os robôs de exemplo para o diretório de robôs da sua instalação do Robocode (ou importe o projeto na sua IDE e aponte a pasta de robôs do Robocode).
+2. Siga o material em [`robocode/robocode.md`](./robocode/robocode.md) e copie os robôs das pastas em [`robocode`](./robocode/README.md) para o diretório de robôs da sua instalação do Robocode (ou importe o projeto na sua IDE e aponte a pasta de robôs do Robocode).
 
 3. Abra o Robocode, clique em **Battle → New** e selecione os robôs para a batalha.
 

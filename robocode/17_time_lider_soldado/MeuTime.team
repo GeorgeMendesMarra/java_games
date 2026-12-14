@@ -1,0 +1,5 @@
+# Arquivo de time do Robocode.
+# Lista os robôs do time, separados por vírgula (nome completo com pacote).
+# Coloque este arquivo na mesma pasta dos robôs (ex.: robots/alunos/).
+# Aqui o time tem 1 Lider e 2 Soldados.
+robots=alunos.Lider,alunos.Soldado,alunos.Soldado

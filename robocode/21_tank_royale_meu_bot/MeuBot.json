@@ -1,0 +1,9 @@
+{
+  "name": "MeuBot",
+  "version": "1.0",
+  "authors": ["Nome do Aluno"],
+  "description": "Meu primeiro bot no Tank Royale",
+  "gameTypes": ["classic", "melee", "1v1"],
+  "platform": "Java",
+  "programmingLang": "Java"
+}
